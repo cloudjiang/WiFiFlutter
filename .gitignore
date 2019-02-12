@@ -9,3 +9,5 @@ build/
 .flutter-plugins
 
 .idea
+config.bat
+node_modules
